@@ -14,7 +14,7 @@ Editar ou excluir qualquer item com apenas alguns cliques.
 
 Manter seus dados salvos diretamente no navegador, graças ao LocalStorage. Pode fechar a aba sem medo de perder seu trabalho.
 
-🎯 O Coração do Desafio: Regras e Validações
+🎯 Regras e Validações
 A parte mais interessante foi implementar todas as regras de negócio para garantir que os dados inseridos fossem sempre válidos. O formulário valida tudo em tempo real:
 
 Nome do Item: Apenas letras, com no máximo 50 caracteres.
@@ -54,10 +54,10 @@ pnpm install
 Inicie o servidor de desenvolvimento:
 
 # Usando npm
-npm run dev
+npm run dev --legacy-peer-deps
 
 # Ou com pnpm
-pnpm run dev
+pnpm run dev --legacy-peer-deps
 
 Pronto! Agora é só abrir seu navegador e acessar http://localhost:5173.
 
